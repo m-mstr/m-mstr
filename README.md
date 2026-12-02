@@ -13,6 +13,7 @@ compliance platform, building data migration tooling in TypeScript, React and Po
 ## 🛠 Tools
 
 **Data:** SQL · Snowflake · dbt · Power BI · DAX · Power Query · Python · Excel
+
 **Development:** TypeScript · React · PostgreSQL · Supabase · Git
 
 ## 🔨 Currently building
