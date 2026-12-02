@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Matt 👋
 
-<!--
-**m-mstr/m-mstr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst who builds automated reporting pipelines, from raw source data to live dashboards.
 
-Here are some ideas to get you started:
+In my first year in analytics, I independently built an end-to-end KPI reporting system for a
+400+ employee organization: Power Query automation, then Snowflake SQL models and live Power BI
+dashboards, saving 4–6 hours of manual reporting every day. I enjoy tracing data discrepancies
+to their root cause and making metrics people can trust.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also volunteer as a full-stack developer on [Trike](https://trike.co), an HR training and
+compliance platform, building data migration tooling in TypeScript, React and PostgreSQL.
+
+## 🛠 Tools
+
+**Data:** SQL · Snowflake · dbt · Power BI · DAX · Power Query · Python · Excel
+**Development:** TypeScript · React · PostgreSQL · Supabase · Git
+
+## 🔨 Currently building
+
+- **Call center analytics pipeline** (dbt + SQL): segment-level skill attribution and
+  call-outcome classification on synthetic call data, with tests and docs
+- **Weather forecasting app** (Python): analog-based forecasting from historical weather data
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/mattmister/)
