@@ -18,9 +18,10 @@ compliance platform, building data migration tooling in TypeScript, React and Po
 
 ## 🔨 Currently building
 
-- **Call center analytics pipeline** (dbt + SQL): segment-level skill attribution and
-  call-outcome classification on synthetic call data, with tests and docs
-- **Weather forecasting app** (Python): analog-based forecasting from historical weather data
+- **Headache & weather trigger tracker** (Python, dbt, SQL): logs headaches and pulls
+  the hourly weather around each one to look for possible triggers, like pressure drops
+  or humidity swings. Built as a tested, documented dbt pipeline with a dashboard, using
+  synthetic headache data.
 
 ## 📫 Contact
 
