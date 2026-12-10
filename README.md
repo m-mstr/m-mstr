@@ -12,15 +12,16 @@ compliance platform, building data migration tooling in TypeScript, React and Po
 
 ## 🛠 Tools
 
-**Data:** SQL · Snowflake · dbt · Power BI · DAX · Power Query · Python · Excel
+**Data:** SQL · Snowflake · dbt · Power BI · DAX · Power Query · Python · DuckDB · Excel
 
 **Development:** TypeScript · React · PostgreSQL · Git
 
 ## 🔨 Currently building
 
-- **Headache & weather trigger tracker** (Python, dbt, SQL): logs headaches and pulls
-  the hourly weather around each one to look for possible triggers, like pressure drops
-  or humidity swings. Built as a tested, documented dbt pipeline with a dashboard, using
+- **[Headache & weather trigger tracker](https://github.com/m-mstr/headache-weather)**
+  (Python, DuckDB, dbt): a pipeline that pairs headache logs with hourly weather to look
+  for possible triggers like pressure drops. Ingestion from the Open-Meteo API is live,
+  with data validation and tests; dbt models, CI and trigger analysis are next. Uses
   synthetic headache data.
 
 ## 📫 Contact
