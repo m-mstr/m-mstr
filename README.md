@@ -2,6 +2,8 @@
 
 Data analyst who builds automated reporting pipelines, from raw source data to live dashboards.
 
+Portfolio: [mattmister.com](https://mattmister.com)
+
 In my first year in analytics, I independently built an end-to-end KPI reporting system for a
 400+ employee organization: Power Query automation, then Snowflake SQL models and live Power BI
 dashboards, saving 4–6 hours of manual reporting every day. I enjoy tracing data discrepancies
@@ -20,10 +22,10 @@ compliance platform, building data migration tooling in TypeScript, React and Po
 
 - **[Headache & weather trigger tracker](https://github.com/m-mstr/headache-weather)**
   (Python, DuckDB, dbt): a pipeline that pairs headache logs with hourly weather to look
-  for possible triggers like pressure drops. Ingestion from the Open-Meteo API is live,
-  with data validation and tests; dbt models, CI and trigger analysis are next. Uses
-  synthetic headache data.
+  for possible triggers like pressure drops. The dbt models and Open-Meteo API
+  ingestion are done, with data validation and tests; CI and trigger analysis are next. Uses
+  synthetic headache data. [Case study](https://mattmister.com/projects/headache-weather).
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/mattmister/)
+[mattmister.com](https://mattmister.com) · [LinkedIn](https://www.linkedin.com/in/mattmister/)
